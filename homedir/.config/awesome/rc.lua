@@ -248,6 +248,7 @@ local myvolume = lain.widget.alsa({
 })
 
 local mytemp = lain.widget.temp({
+      tempfile = "/sys/devices/virtual/thermal/thermal_zone7/temp",
       timeout = 15,
       settings = function()
          local msg = math.floor(coretemp_now) .. "° "
